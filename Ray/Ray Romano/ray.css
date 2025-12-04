@@ -1,0 +1,401 @@
+*{
+    padding: 0px;
+    box-sizing: border-box;
+    margin: 0px;
+    font-family: futura pt;
+    scroll-behavior: smooth;
+}
+body{
+    position: relative;
+}
+nav{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+nav img{
+    height: 100px;
+    width: 100px;
+}
+nav ol{
+    width: 1230px;
+    list-style: none;
+    display: flex;
+    justify-content: end;
+    gap: 35px;
+}
+nav ol li{
+    font-size: 10.5px;
+    font-weight:600;
+    letter-spacing: 3px;
+}
+#sec1{
+    background-image:url(./Assets/img1.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+#sec1 div{
+    /* border: 2px solid red; */
+    width: 90%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+#sec1 h1{
+    /* border: 2px solid red; */
+    background-color: rgba(255, 255, 255, .6);
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: futura-pt;
+    font-weight: 100;
+    width: 49%;
+    height: 76px;
+    letter-spacing: 4px;
+    /* text-indent: 5px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec1 p{
+    /* border: 2px solid red; */
+    background-color: rgba(255, 255, 255, .83);
+    font-size: 20px;
+    height: 80px;
+    width: 62%;
+    font-family: futura-pt;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec2{
+    /* border: 2px solid green; */
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec2 div{
+    /* border: 2px solid red; */
+    width: 65%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+#sec2 div h3{
+    /* border: 2px solid blue; */
+    text-transform: uppercase;
+    font-size: 28px;
+    font-weight: 600;
+    height: 50px;
+    width: 380px;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+#sec2 p{
+    /* border: 2px solid; */
+    font-size: 17px;
+    font-family: futura-pt;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height:150px;
+    width: 98%;
+    line-height: 25px;
+}
+#sec3{
+    /* border: 2px solid green; */
+    background-image:url(./Assets/img2.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 740px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec3 div{
+    /* border: 2px solid red; */
+    height: 580px;
+    width: 90%;
+}
+#sec3 h1{
+    background-color:rgba(255, 252, 252, 0.644);
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: futura-pt;
+    font-weight: 100;
+    width: 65%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    letter-spacing: 3px;
+    text-indent: 17px;
+}
+#sec4{
+    /* border: 2px solid green; */
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec4 div{
+    /* border: 2px solid red; */
+    width: 63%;
+    height: 250px;
+}
+#sec4 h3{
+    /* border: 2px solid blue; */
+    text-transform: uppercase;
+    font-size: 20px;
+    letter-spacing: 2px;
+    height: 50px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+#sec4 p{
+    /* border: 2px solid hotpink; */
+    font-size: 16px;
+    line-height: 23px;
+    color: #363636;;
+    font-family: proxima-nova;
+    font-weight: 400;
+}
+#sec5{
+    /* border: 2px solid green; */
+    background-image:url(./Assets/img3.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 740px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec5 div{
+    /* border: 2px solid red; */
+    height: 580px;
+    width: 90%;
+}
+#sec5 h1{
+    background-color:rgba(255, 252, 252, 0.644);
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: futura-pt;
+    font-weight: 100;
+    width: 18%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    letter-spacing: 4px;
+    text-indent: 17px;
+}
+#sec6{
+    /* border: 2px solid green; */
+    height: 370px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec6 div{
+    /* border: 2px solid red; */
+    width: 65%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+#sec6 div h3{
+    /* border: 2px solid blue; */
+    text-transform: uppercase;
+    font-size: 19px;
+    font-weight: 600;
+    height: 50px;
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+#sec6 p{
+    /* border: 2px solid; */
+    font-size: 16px;
+    font-family: futura-pt;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height:150px;
+    width: 98%;
+    line-height: 21px;
+}
+#sec7{
+    /* border: 2px solid green; */
+    background-image:url(./Assets/img4.jpeg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 740px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec7 aside{
+    /* border: 2px solid red; */
+    height: 580px;
+    width: 90%;
+}
+#sec7 h1{
+    background-color:rgba(255, 252, 252, 0.644);
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: futura-pt;
+    font-weight: 100;
+    width: 27%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    letter-spacing: 4px;
+    text-indent: 17px;
+}
+#sec8{
+    /* border: 2px solid green; */
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec8 div{
+    /* border: 2px solid red; */
+    width: 65%;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+#sec8 div h2{
+    /* border: 2px solid blue; */
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 450;
+    height: 50px;
+    width: 480px;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+#sec8 p{
+    /* border: 2px solid; */
+    font-size: 15px;
+    font-family: futura-pt;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height:30px;
+    width: 98%;
+    line-height: 25px;
+}
+#sec9{
+    background-image:url(./Assets/img5.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 740px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec9 div{
+    /* border: 2px solid red; */
+    height: 580px;
+    width: 90%;
+}
+#sec9 h1{
+    background-color:rgba(255, 252, 252, 0.644);
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: futura-pt;
+    font-weight: 100;
+    width: 18%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    letter-spacing: 4px;
+    text-indent: 17px;
+}
+#sec10{
+    /* border: 2px solid green; */
+    height: 1040px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#sec10 article{
+    /* border: 2px solid red; */
+    height: 800px;
+    width: 64%;
+    display: grid;
+    grid-template-columns: 300px 300px 320px;
+    gap: 35px;
+}
+#sec10 div{
+    height: 100px;
+    width: 100px;
+}
+#sec10 img{
+    height: 200px;
+    width: 300px;
+}
+#sec10 figcaption{
+    /* border: 2px solid yellow; */
+    height: 30px;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+    font-size: small;
+}
+footer{
+    /* border: 2px solid red; */
+    height: 150px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+footer main{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    /* border: 2px solid white; */
+    color: white;
+    font-weight: 200;
+    height: 60px;
+    width: 650px;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+
